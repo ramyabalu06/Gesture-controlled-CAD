@@ -1,5 +1,5 @@
 # Gesture-controlled-CAD
-Gesture-controlled CAD software for intuitive 3D model creation and manipulation.
+A real-time gesture-controlled CAD-inspired drawing system built with Python, OpenCV, MediaPipe Hands, and NumPy
 
 # Features
 
